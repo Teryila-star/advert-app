@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Imgur Media Share App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="topbar">
+<div class="brand">
+<img src="https://i.imgur.com/2b7YqgR.png" alt="logo" class="logo" onerror="this.style.display='none'" />
+<div>
+<h1>Imgur Media Share</h1>
+<p class="sub">Share images & clips instantly — owner-only controls</p>
+</div>
+</div>
+<div class="actions">
+<button id="btnPrev" title="Previous">⟨ Prev</button>
+<button id="btnPlay" title="Play/Pause">Pause</button>
+<button id="btnNext" title="Next">Next ⟩</button>
+<button id="btnDownload" title="Download">Download</button>
+<button id="btnCopy" title="Copy link">Copy Link</button>
+<button id="btnShare" title="Share">Share</button>
+</div>
+</header>
+
+
+<main>
+<div id="loader" class="loader hidden">Loading…</div>
+
+
+<section id="masonry" class="masonry"></section>
+
+
+<div id="viewer" class="viewer hidden">
+<button id="viewerClose" class="viewer-close">✕</button>
+<div id="viewerInner" class="viewer-inner"></div>
+<div class="viewer-controls">
+<button id="viewerPrev">Prev</button>
+<button id="viewerNext">Next</button>
+</div>
+</div>
+</main>
+
+
+<footer class="marquee-wrap">
+<div class="marquee" aria-hidden>
+<div class="marquee-inner">we offer the best and affordable services — landscaping, welding, porches, water collector — call 09099199440</div>
+</div>
+</footer>
+</div>
+
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

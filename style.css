@@ -1,0 +1,40 @@
+:root{--bg:#0b0b0b;--accent:#f5c65c;--muted:#e6d6b3}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Arial;background:var(--bg);color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:16px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:48px;height:48px;border-radius:8px}
+.actions button{margin-left:8px;padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);cursor:pointer}
+
+
+/* Loader */
+.loader{width:100%;text-align:center;padding:18px;border-radius:10px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.03));}
+.hidden{display:none}
+
+
+/* Masonry grid (CSS Columns fallback) */
+.masonry{column-count:3;column-gap:12px}
+@media (max-width:900px){.masonry{column-count:2}}
+@media (max-width:600px){.masonry{column-count:1}}
+
+
+.card{display:inline-block;width:100%;margin:0 0 12px;border-radius:12px;background:#101010;padding:8px;border:1px solid rgba(255,255,255,0.03)}
+.card img,.card video{width:100%;height:auto;border-radius:8px;display:block}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.card .meta button{padding:6px 8px;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted);cursor:pointer}
+
+
+/* Viewer */
+.viewer{position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:999;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+.viewer-inner{max-width:90%;max-height:80%;display:flex;align-items:center;justify-content:center}
+.viewer-inner img,.viewer-inner video{max-width:100%;max-height:100%;border-radius:12px}
+.viewer-close{position:absolute;top:18px;right:18px;padding:8px 10px;border-radius:6px;background:transparent;border:1px solid rgba(255,255,255,0.06);cursor:pointer}
+.viewer-controls{position:fixed;bottom:18px;display:flex;gap:8px}
+
+
+/* marquee */
+.marquee-wrap{margin-top:14px}
+.marquee{overflow:hidden;border-radius:8px;background:rgba(255,255,255,0.02);padding:8px}
+.marquee-inner{display:inline-block;white-space:nowrap;padding-left:100%;animation:marq 25s linear infinite}
+@keyframes marq{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
